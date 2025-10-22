@@ -1,0 +1,14 @@
+C:\Users\Paulo Daniel\Documents\Workarea\C#\Projetos\Básicos\CadastroClientes\bin\Debug\net9.0\CadastroClientes.exe
+C:\Users\Paulo Daniel\Documents\Workarea\C#\Projetos\Básicos\CadastroClientes\bin\Debug\net9.0\CadastroClientes.deps.json
+C:\Users\Paulo Daniel\Documents\Workarea\C#\Projetos\Básicos\CadastroClientes\bin\Debug\net9.0\CadastroClientes.runtimeconfig.json
+C:\Users\Paulo Daniel\Documents\Workarea\C#\Projetos\Básicos\CadastroClientes\bin\Debug\net9.0\CadastroClientes.dll
+C:\Users\Paulo Daniel\Documents\Workarea\C#\Projetos\Básicos\CadastroClientes\bin\Debug\net9.0\CadastroClientes.pdb
+C:\Users\Paulo Daniel\Documents\Workarea\C#\Projetos\Básicos\CadastroClientes\obj\Debug\net9.0\CadastroClientes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Paulo Daniel\Documents\Workarea\C#\Projetos\Básicos\CadastroClientes\obj\Debug\net9.0\CadastroClientes.AssemblyInfoInputs.cache
+C:\Users\Paulo Daniel\Documents\Workarea\C#\Projetos\Básicos\CadastroClientes\obj\Debug\net9.0\CadastroClientes.AssemblyInfo.cs
+C:\Users\Paulo Daniel\Documents\Workarea\C#\Projetos\Básicos\CadastroClientes\obj\Debug\net9.0\CadastroClientes.csproj.CoreCompileInputs.cache
+C:\Users\Paulo Daniel\Documents\Workarea\C#\Projetos\Básicos\CadastroClientes\obj\Debug\net9.0\CadastroClientes.dll
+C:\Users\Paulo Daniel\Documents\Workarea\C#\Projetos\Básicos\CadastroClientes\obj\Debug\net9.0\refint\CadastroClientes.dll
+C:\Users\Paulo Daniel\Documents\Workarea\C#\Projetos\Básicos\CadastroClientes\obj\Debug\net9.0\CadastroClientes.pdb
+C:\Users\Paulo Daniel\Documents\Workarea\C#\Projetos\Básicos\CadastroClientes\obj\Debug\net9.0\CadastroClientes.genruntimeconfig.cache
+C:\Users\Paulo Daniel\Documents\Workarea\C#\Projetos\Básicos\CadastroClientes\obj\Debug\net9.0\ref\CadastroClientes.dll
